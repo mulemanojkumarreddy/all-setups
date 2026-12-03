@@ -33,7 +33,7 @@ tar -zxvf apache-tomcat-9.0.124.tar.gz
 sed -i '/<\/tomcat-users>/i\
 <role rolename="manager-gui"/>\
 <role rolename="manager-script"/>\
-<user username="tomcat" password="CHANGE_THIS_TO_A_STRONG_PASSWORD" roles="manager-gui,manager-script"/>' apache-tomcat-9.0.124/conf/tomcat-users.xml
+<user username="tomcat" password="admin@123" roles="manager-gui,manager-script"/>' apache-tomcat-9.0.124/conf/tomcat-users.xml
 
 # Make Tomcat scripts executable
 chmod +x apache-tomcat-9.0.124/bin/*.sh
